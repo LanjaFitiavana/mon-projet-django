@@ -1,0 +1,70 @@
+.in{
+    border: 1px solid blue;
+    border-radius: 15px;
+    transition: border-color 1s;
+    height: 50px;
+    width: 40%;
+    margin-left: 30%;
+}
+h3{
+    text-align: center;
+}
+.input:focus{
+    border-color: aquamarine;
+}
+input::placeholder {
+    text-align: center;
+}
+body {
+    background-color: gray;
+    margin: 0px;
+    padding: 0px;
+}
+form label{
+    display: none;
+}
+ul.errorlist{
+    display: none;
+} 
+table{
+    border-collapse: collapse;
+}
+tr,td{
+    border: 2px solid wheat;
+    text-align: center;
+}
+a {
+    text-decoration: none;
+}
+#supr{
+    background-color: red;
+    color: aliceblue;
+    width: 30%;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+
+}
+
+#ac{
+    background-color: blue;
+    color: aliceblue;
+    padding: 0px;
+    width: 30%;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+    cursor :pointer;
+
+}
+#ap{
+    
+    background-color: rgba(6, 224, 79, 0.966);
+    color: aliceblue;
+    padding: 0px;
+    width: 30%;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+    cursor :pointer;
+}

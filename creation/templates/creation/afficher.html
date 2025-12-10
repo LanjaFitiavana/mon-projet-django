@@ -1,0 +1,45 @@
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'creation/style.css'%}">
+</head>
+<body>
+    <center>
+        {% if messages %}
+            {% for message in messages %}
+                <p>{{ message }}</p>
+            {% endfor %}
+        {% endif %}
+            <table>
+                <tr>
+                    <td>nom</td>
+                    <td>prenom</td>
+                    <td>numero</td>
+                    <td>im</td>
+                    <td>email</td>
+                    <td>datede prise du poste</td>
+                    <td>modifier</td>
+                    <td>suprimer</td>
+                </tr>
+                {% if obj %}
+                    {% for i in obj %}
+                        <tr>
+                            <td>{{i.nom }}</td>
+                            <td>{{i.prenom }}</td>
+                            <td>{{i.numero }}</td>
+                            <td>{{i.im }}</td>
+                            <td>{{i.email }}</td>
+                            <td>{{i.date }}</td>
+                            <td><a href="{% url 'modifier' i.pk %}">MOD</a></td>
+                            <td ><a href="{% url 'confirm' i.pk %}">X</a></td>    
+                        </tr>
+                    {% endfor %}
+                {% endif %}
+            </table>
+            <a href="{% url 'accueill' %}">ajouter un employer</a>
+    </center>
+</body>
+</html>

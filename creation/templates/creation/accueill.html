@@ -1,0 +1,25 @@
+{% load static %}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'creation/style.css'%}">
+</head>
+<body>
+    <fieldset>
+        <center>
+            {% if messages %}
+                {% for message in messages %}
+                    <p>{{ message }}</p>
+                {% endfor %}
+            {% endif %}
+        </center>
+            <form action="" method="post">
+                <h3>Veuillez remplisser tous les champs</h3>
+                {% csrf_token %}           
+                {{ form.as_p }}
+                    <center><button type="submit" id="ac">enregistrer</button></center>
+            </form> 
+    </fieldset>
+</body>
+</html>

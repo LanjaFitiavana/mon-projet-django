@@ -1,0 +1,25 @@
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'creation/style.css' %}">
+</head>
+<body>
+    
+    <fieldset>
+            <form action="" method="post">
+                
+        {% if messages %}
+            {% for message in messages %}
+                <p>{{ message }}</p>
+            {% endfor %}
+        {% endif %}
+                {% csrf_token %}           
+                {{ form.as_p }}
+                    <center><button type="submit" id="ac">enregistrer</button></center>
+            </form> 
+    </fieldset>
+</body>
+</html>

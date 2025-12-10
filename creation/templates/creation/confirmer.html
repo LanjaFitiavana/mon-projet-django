@@ -1,0 +1,21 @@
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'creation/style.css'%}">
+</head>
+<body>
+    <center>
+        <p>vous voulez suprimer l'Employeur {{supr.nom}}</p>   
+        <form action="" method="post">
+            {% csrf_token %} 
+            <button type="submit" name="delete" id="supr">oui</button><br><br>
+            <button id="ap">
+                <a href="{% url 'afficher' %}">nom</a>
+            </button>
+        </form> 
+    </center>
+</body>
+</html>
